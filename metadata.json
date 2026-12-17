@@ -1,0 +1,8 @@
+{
+  "name": "Makerspace Virtual Laboratory",
+  "description": "Interactive undergraduate engineering virtual laboratory for Makerspace practices, home appliance & bicycle mechanics, arc welding, solid modelling, 3D printing, and CNC wood routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
